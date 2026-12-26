@@ -4,11 +4,11 @@ AI-powered interruption recovery tool. Initially developed for ForgeHacks Decemb
 
 
 
-\# 🧭 Resume Card
+# 🧭 Resume Card
 
 
 
-\### AI-Powered Interruption Recovery
+### AI-Powered Interruption Recovery
 
 
 
@@ -16,7 +16,7 @@ Developed by Phyllis Mielke for ForgeHacks December 2026.
 
 
 
-\## The Problem
+## The Problem
 
 
 
@@ -28,7 +28,7 @@ Resume Card helps users reconstruct their train of thought from incomplete or un
 
 
 
-\## The Solution
+## The Solution
 
 
 
@@ -40,13 +40,13 @@ Each card identifies:
 
 
 
-\- What the user was doing.
+- What the user was doing.
 
-\- Where they stopped.
+- Where they stopped.
 
-\- One small next step.
+- One small next step.
 
-\- A clarification question when necessary.
+- A clarification question when necessary.
 
 
 
@@ -54,7 +54,7 @@ Users can review, edit, save, and retrieve their cards.
 
 
 
-\## Human-Centered Design
+## Human-Centered Design
 
 
 
@@ -66,37 +66,37 @@ AI provides assistance, but the user retains control over the final response and
 
 
 
-\## Technology
+## Technology
 
 
 
-\- Python 3.12
+- Python 3.12
 
-\- Streamlit
+- Streamlit
 
-\- Google Gemini 3.5 Flash-Lite API
+- Google Gemini 3.5 Flash-Lite API
 
-\- SQLite
+- SQLite
 
-\- Git and GitHub
-
-
-
-\## Project Structure
+- Git and GitHub
 
 
 
-\- app.py — User interface
-
-\- resume\_card.py — AI processing and prompt logic
-
-\- storage.py — Local database operations
-
-\- requirements.txt — Required Python libraries
+## Project Structure
 
 
 
-\## Installation
+- app.py — User interface
+
+- resume_card.py — AI processing and prompt logic
+
+- storage.py — Local database operations
+
+- requirements.txt — Required Python libraries
+
+
+
+## Installation
 
 
 
@@ -152,9 +152,9 @@ Load the key securely:
 
 ```bash
 
-read -r -s -p "Paste Gemini API key: " GEMINI\_API\_KEY
+read -r -s -p "Paste Gemini API key: " GEMINI_API_KEY
 
-export GEMINI\_API\_KEY
+export GEMINI_API_KEY
 
 ```
 
@@ -172,7 +172,7 @@ python -m streamlit run app.py --server.address 127.0.0.1
 
 
 
-\## Testing
+## Testing
 
 
 
@@ -180,23 +180,23 @@ The MVP passed manual functional tests for:
 
 
 
-\- Clear task descriptions
+- Clear task descriptions
 
-\- Ambiguous and incomplete notes
+- Ambiguous and incomplete notes
 
-\- Empty input
+- Empty input
 
-\- AI clarification questions
+- AI clarification questions
 
-\- Human editing and correction
+- Human editing and correction
 
-\- Saving cards
+- Saving cards
 
-\- Recovering saved cards after restarting the application
+- Recovering saved cards after restarting the application
 
 
 
-\## Privacy and Limitations
+## Privacy and Limitations
 
 
 
@@ -220,7 +220,7 @@ Formal usability studies and clinical effectiveness testing have not been conduc
 
 
 
-\## Development History
+## Development History
 
 
 
@@ -236,7 +236,7 @@ ChatGPT and Claude assisted with ideation, programming guidance, debugging, and 
 
 
 
-\## Future Development
+## Future Development
 
 
 
